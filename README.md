@@ -74,7 +74,8 @@ https://www.cbr-xml-daily.ru/
 
     python -m venv venv
     source venv/bin/activate
-    pip install -r requirements.txt
+    pip3 install -r requirements.txt
+    python manage.py makemigrations
     python manage.py migrate
     python manage.py runserver
 
@@ -86,4 +87,3 @@ https://www.cbr-xml-daily.ru/
     Python 3.10
     Django 3.x
     SQLite
-    Docker
