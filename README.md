@@ -43,7 +43,6 @@ https://www.cbr-xml-daily.ru/
 
 ```json
 {
-  "current_rate": 92.31,
   "fetched_from_api": true,
   "last_requests": [
     {
@@ -70,15 +69,8 @@ https://www.cbr-xml-daily.ru/
 
 
 
---------Запуск проекта--------
---------Запуск через Docker--------
 
-    docker build -t currencyservice .
-    docker run -p 8000:8000 currencyservice
-    После запуска сервис будет доступен по адресу:
-    http://127.0.0.1:8000/get-current-usd/
-
---------Локальный запуск (без Docker)--------
+--------Локальный запуск--------
 
     python -m venv venv
     source venv/bin/activate

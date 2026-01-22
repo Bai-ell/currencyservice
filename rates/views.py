@@ -3,12 +3,11 @@ from .service import get_usd_rate
 from .models import USDRateRequest
 
 def get_current_usd(request):
-    current_rate, fetched_from_api = get_usd_rate()
+    fetched_from_api = get_usd_rate()
 
-    last_requests = USDRateRequest.objects.all()[:10]
+    last_requests = USDRateRequest.objects.all()
 
     return JsonResponse({
-        "current_rate": float(current_rate.rate),
         "fetched_from_api": fetched_from_api,
         "last_requests": [
             {
